@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="DSH auto restart">
+  <rect x="2.5" y="2.5" width="27" height="27" rx="7" fill="#18263d" stroke="#7fb4ff" stroke-width="1.5"/>
+  <path d="M23.2 11.4A8.4 8.4 0 1 0 24.2 18" fill="none" stroke="#9be7c4" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M23.8 8.2v5.1h-5.1" fill="none" stroke="#9be7c4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 12.2v4.4l3 1.8" fill="none" stroke="#ffd166" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

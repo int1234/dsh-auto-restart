@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH 自动重启",
+    "description": "给会话一个 dsh_restart 工具：在本轮回复正常结束后安全重启 DeepSeek Harness；由 AI 通过 continueAfterRestart 判断重启后是否继续任务，选继续时插件会自动发续接命令，选不继续则不自动唤醒会话。重启那一刻其他正在运行的会话可能被打断。没有额外界面，直接在会话里调用工具即可。"
+  }
+}

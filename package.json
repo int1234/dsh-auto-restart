@@ -1,0 +1,53 @@
+{
+  "name": "dsh-auto-restart",
+  "version": "0.1.0",
+  "private": true,
+  "description": "给会话一个 dsh_restart 工具：在调用方本轮回复结束后安全重启 DeepSeek Harness；由 AI 决定重启后是否继续任务，选继续时插件自动发续接命令。",
+  "author": "int1234",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/int1234/dsh-auto-restart.git"
+  },
+  "homepage": "https://github.com/int1234/dsh-auto-restart#readme",
+  "bugs": {
+    "url": "https://github.com/int1234/dsh-auto-restart/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "restart",
+    "auto-restart"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "scripts",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "tests"
+  ],
+  "scripts": {
+    "test": "node tests/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH auto restart",
+    "description": "Adds the dsh_restart tool so a session can restart DeepSeek Harness safely: the restart waits until the calling turn ends, and the AI decides through continueAfterRestart whether the session should continue automatically after relaunch; when true the plugin sends the continuation prompt, when false it stays quiet. Other sessions running at that moment may still be interrupted. No panel is added; use the tool from any session."
+  }
+}

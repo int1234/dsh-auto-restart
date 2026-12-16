@@ -1,0 +1,5 @@
+- insert:
+    - id: auto-restart
+      name: dsh-auto-restart
+      config:
+        enabled: true
